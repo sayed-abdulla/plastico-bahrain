@@ -8,6 +8,7 @@ import water from './assets/water.jpg';
 import waste from './assets/waste.jpg';
 import civil from './assets/civil.jpg';
 import factory from './assets/extrusion.jpg';
+import plasticoLogo from './assets/plastico-logo.svg';
 
 const applicationPhotos = { water, wastewater: waste, infrastructure: civil };
 const initialQuote = { product: '', details: '' };
@@ -15,8 +16,7 @@ const initialQuote = { product: '', details: '' };
 function Brand({ t }) {
   return (
     <a className="brand" href="#" aria-label={t('Plastico Bahrain home')}>
-      <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
-      <span className="brand-text">{t('PLASTICO')}<span>{t('BAHRAIN')}</span></span>
+      <img src={plasticoLogo} width="177" height="58" alt="" />
     </a>
   );
 }

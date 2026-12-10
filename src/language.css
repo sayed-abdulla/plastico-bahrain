@@ -18,17 +18,15 @@
   white-space: nowrap;
 }
 .language-switch[lang="ar"] { font-family: "Noto Sans Arabic", Inter, sans-serif; }
-.language-switch:hover { border-color: var(--accent); color: var(--accent); }
+.language-switch:hover { border-color: var(--accent-on-dark); color: var(--accent-on-dark); }
 
 html[lang="ar"] { --display: "Noto Sans Arabic", Inter, Arial, sans-serif; }
 html[lang="ar"] body { line-height: 1.68; }
-html[lang="ar"] :is(h1, h2, h3, h4, .brand-text, .brand-text span, .eyebrow, .hero-materials p, .spec-standard, .spec-name) { letter-spacing: 0; }
+html[lang="ar"] :is(h1, h2, h3, h4, .eyebrow, .hero-materials p, .spec-standard, .spec-name) { letter-spacing: 0; }
 html[lang="ar"] :is(h2, h3) { line-height: 1.17; }
-html[lang="ar"] .brand-text { line-height: 1.22; }
-html[lang="ar"] .brand-text span { font-size: .68rem; }
 html[lang="ar"] .language-switch[lang="en"] { font-family: Inter, Arial, sans-serif; }
 html[lang="ar"] .hero h1 { font-size: clamp(4rem, 7.7vw, 8.2rem); line-height: .99; }
-html[lang="ar"] .hero-main::before { background: radial-gradient(ellipse 46% 67% at 46% 48%, #1b1514 0%, transparent 78%); }
+html[lang="ar"] .hero-main::before { background: radial-gradient(ellipse 46% 67% at 46% 48%, #1e1218 0%, transparent 78%); }
 html[lang="ar"] .hero-art { left: 12%; right: 20%; }
 html[lang="ar"] .hero-lead { max-width: 16.8rem; line-height: 1.72; }
 html[lang="ar"] .application-tabs button { text-align: right; }
@@ -54,7 +52,7 @@ html[lang="ar"] .factory-figure figcaption { left: auto; right: .65rem; }
 @media (max-width: 690px) {
   html[lang="ar"] .hero h1 { font-size: clamp(2.5rem, 9.5vw, 4.8rem); line-height: 1.16; }
   html[lang="ar"] .hero-art { left: -10%; right: -10%; }
-  html[lang="ar"] .hero-main::before { background: radial-gradient(ellipse 59% 42% at 43% 61%, #211614, transparent 91%); }
+  html[lang="ar"] .hero-main::before { background: radial-gradient(ellipse 59% 42% at 43% 61%, #23121a, transparent 91%); }
   html[lang="ar"] .hero-lead { max-width: 24rem; }
   html[lang="ar"] .application-tabs button span { font-size: .76rem; line-height: 1.35; }
 }

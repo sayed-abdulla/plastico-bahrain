@@ -55,10 +55,10 @@ export function createProductModel(host, finish) {
   camera.lookAt(0, 0, 0);
 
   scene.add(new THREE.HemisphereLight('#f4e8e0', '#2d2020', 2.45));
-  const key = new THREE.DirectionalLight('#fff3e8', 3.3);
+  const key = new THREE.DirectionalLight('#fff3f6', 3.3);
   key.position.set(-3, 5, 4);
   scene.add(key);
-  const rim = new THREE.DirectionalLight('#ff9b71', 2.9);
+  const rim = new THREE.DirectionalLight('#fa587b', 2.9);
   rim.position.set(4, 1.3, -4);
   scene.add(rim);
   const fill = new THREE.DirectionalLight('#88bbd1', .95);
@@ -166,8 +166,8 @@ function studioEnvironment(renderer) {
   const height = 64;
   const pixels = new Float32Array(width * height * 4);
   const lights = [
-    { x: .22, y: .38, w: .062, h: .24, color: [2.8, 2.35, 2.06] },
-    { x: .62, y: .45, w: .055, h: .23, color: [4.3, .94, .39] },
+    { x: .22, y: .38, w: .062, h: .24, color: [2.8, 2.35, 2.45] },
+    { x: .62, y: .45, w: .055, h: .23, color: [4.3, .28, .61] },
     { x: .87, y: .26, w: .13, h: .085, color: [1.65, 1.94, 2.45] },
   ];
   for (let y = 0; y < height; y++) {
@@ -204,12 +204,12 @@ export function createHeroModel(host, section, motion) {
   const scene = new THREE.Scene();
   const environment = studioEnvironment(renderer);
   scene.environment = environment.texture;
-  scene.add(new THREE.HemisphereLight('#f0dfd5', '#24191a', .95));
+  scene.add(new THREE.HemisphereLight('#f0dde3', '#24191a', .95));
 
-  const key = new THREE.DirectionalLight('#f9ece3', 1.85);
+  const key = new THREE.DirectionalLight('#f9e9ef', 1.85);
   key.position.set(-3, 4, 3);
   scene.add(key);
-  const edge = new THREE.DirectionalLight('#ff663d', 3.7);
+  const edge = new THREE.DirectionalLight('#fb3258', 3.7);
   edge.position.set(4, 1, -3);
   scene.add(edge);
   const fill = new THREE.DirectionalLight('#bac8e3', .76);
@@ -220,7 +220,7 @@ export function createHeroModel(host, section, motion) {
     color: '#4b4a4c', roughness: .37, metalness: .08, clearcoat: .11,
     clearcoatRoughness: .25, side: THREE.DoubleSide, envMapIntensity: 1.25,
   });
-  const inside = new THREE.MeshStandardMaterial({ color: '#655552', roughness: .55, side: THREE.DoubleSide });
+  const inside = new THREE.MeshStandardMaterial({ color: '#63525c', roughness: .55, side: THREE.DoubleSide });
   const elbow = makeTube(new ElbowPath(), .53, .415, true, material, inside);
   const shortPipePath = new THREE.LineCurve3(new THREE.Vector3(.91, 1.2, 0), new THREE.Vector3(.91, 2.18, 0));
   const shortPipe = makeTube(shortPipePath, .408, .34, false, material, inside);

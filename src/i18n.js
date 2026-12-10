@@ -3,8 +3,6 @@ const arabic = {
   'Plastico Bahrain manufactures thermoplastic pipes and fittings for water, wastewater and infrastructure. Explore our piping systems and request a quote.': 'تصنّع بلاستيكو البحرين الأنابيب والوصلات البلاستيكية للمياه والصرف الصحي والبنية التحتية. استعرض أنظمة الأنابيب واطلب عرض سعر.',
   'Skip to content': 'انتقل إلى المحتوى',
   'Plastico Bahrain home': 'الصفحة الرئيسية لبلاستيكو البحرين',
-  PLASTICO: 'بلاستيكو',
-  BAHRAIN: 'البحرين',
   Menu: 'القائمة',
   'Main navigation': 'التنقل الرئيسي',
   'Piping systems': 'أنظمة الأنابيب',
