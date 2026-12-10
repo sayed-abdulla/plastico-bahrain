@@ -1,0 +1,60 @@
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url(./assets/noto-sans-arabic.woff2) format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+.header-actions { display: flex; align-items: center; gap: .55rem; }
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.55rem;
+  padding: .35rem .65rem;
+  border: 1px solid #5f5a5b;
+  color: var(--white);
+  font-size: .85rem;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.language-switch[lang="ar"] { font-family: "Noto Sans Arabic", Inter, sans-serif; }
+.language-switch:hover { border-color: var(--accent); color: var(--accent); }
+
+html[lang="ar"] { --display: "Noto Sans Arabic", Inter, Arial, sans-serif; }
+html[lang="ar"] body { line-height: 1.68; }
+html[lang="ar"] :is(h1, h2, h3, h4, .brand-text, .brand-text span, .eyebrow, .hero-materials p, .spec-standard, .spec-name) { letter-spacing: 0; }
+html[lang="ar"] :is(h2, h3) { line-height: 1.17; }
+html[lang="ar"] .brand-text { line-height: 1.22; }
+html[lang="ar"] .brand-text span { font-size: .68rem; }
+html[lang="ar"] .language-switch[lang="en"] { font-family: Inter, Arial, sans-serif; }
+html[lang="ar"] .hero h1 { font-size: clamp(4rem, 7.7vw, 8.2rem); line-height: .99; }
+html[lang="ar"] .hero-main::before { background: radial-gradient(ellipse 46% 67% at 46% 48%, #1b1514 0%, transparent 78%); }
+html[lang="ar"] .hero-art { left: 12%; right: 20%; }
+html[lang="ar"] .hero-lead { max-width: 16.8rem; line-height: 1.72; }
+html[lang="ar"] .application-tabs button { text-align: right; }
+html[lang="ar"] .material-panel h3 { line-height: 1.1; }
+html[lang="ar"] #quote-form select {
+  padding-left: 1.75rem;
+  padding-right: .65rem;
+  background-image: linear-gradient(45deg,transparent 50%,currentColor 50%), linear-gradient(135deg,currentColor 50%,transparent 50%);
+  background-position: .65rem 53%, .95rem 53%;
+}
+html[lang="ar"] input[type="email"] { direction: ltr; }
+html[lang="ar"] .factory-figure figcaption { left: auto; right: .65rem; }
+
+@media (max-width: 780px) {
+  .header-inner { min-height: 4.3rem; gap: 1rem; }
+  .menu-button { display: flex; align-items: center; gap: .52rem; border: 1px solid #747071; padding: .45rem .65rem; background: transparent; color: var(--white); font-size: .85rem; }
+  .menu-button span { width: .78rem; height: .43rem; border-block: 1px solid currentColor; }
+  .header nav { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: .65rem var(--gutter) 1rem; background: var(--black); border-bottom: 1px solid #747071; }
+  .header nav.open { display: grid; gap: 0; }
+  .header nav a { padding-block: .68rem; }
+  .header-quote { display: none; }
+}
+@media (max-width: 690px) {
+  html[lang="ar"] .hero h1 { font-size: clamp(2.5rem, 9.5vw, 4.8rem); line-height: 1.16; }
+  html[lang="ar"] .hero-art { left: -10%; right: -10%; }
+  html[lang="ar"] .hero-main::before { background: radial-gradient(ellipse 59% 42% at 43% 61%, #211614, transparent 91%); }
+  html[lang="ar"] .hero-lead { max-width: 24rem; }
+  html[lang="ar"] .application-tabs button span { font-size: .76rem; line-height: 1.35; }
+}
