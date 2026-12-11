@@ -280,6 +280,9 @@ function QuoteForm({ locale, quote, setQuote }) {
           <address>
             <a href="mailto:info@plasticobh.com" dir="ltr">info@plasticobh.com</a>
             <a href="tel:+97313616644" dir="ltr">+973 1361 6644</a>
+            <a href="https://www.instagram.com/plasticobahrain/" target="_blank" rel="noopener noreferrer">
+              {t('Instagram')} <bdi>@plasticobahrain</bdi>
+            </a>
             <span>{t('Building 2882, Road 1539, Block 115')}<br />{t('Hidd, Kingdom of Bahrain')}</span>
           </address>
         </div>

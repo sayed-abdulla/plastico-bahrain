@@ -84,6 +84,7 @@ const arabic = {
   'Ask the team for product documentation and the applicable DIN, BS or ASTM standard for your specification.': 'اطلب من فريقنا وثائق المنتجات والمواصفات المعمول بها من DIN أو BS أو ASTM.',
   'Request technical documentation': 'اطلب الوثائق الفنية',
   Contact: 'اتصل بنا',
+  Instagram: 'إنستغرام',
   "Let's talk": 'لنتحدّث',
   'about your project.': 'عن مشروعك.',
   'Tell us what you’re specifying or sourcing. Include the quantities, sizes and standards you need, if known.': 'أخبرنا بالمنتجات التي تبحث عنها، وأدرج الكميات والمقاسات والمواصفات المطلوبة إن كانت معروفة.',
